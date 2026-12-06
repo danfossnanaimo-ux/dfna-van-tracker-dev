@@ -24,9 +24,9 @@
     "name": "611 DFNA",
     "vin": "1FTBR2Y82PKA61238",
     "gps": {
-      "latitude": 49.7009697,
-      "longitude": -124.989944,
-      "dateTime": "2026-12-05T18:59:20.403Z"
+      "latitude": 49.7093811,
+      "longitude": -124.983231,
+      "dateTime": "2026-12-06T01:27:01.560Z"
     }
   },
   {
@@ -36,7 +36,7 @@
     "gps": {
       "latitude": 49.1074867,
       "longitude": -123.89299,
-      "dateTime": "2026-12-05T18:46:43.160Z"
+      "dateTime": "2026-12-06T01:16:43.080Z"
     }
   },
   {
@@ -44,9 +44,9 @@
     "name": "505 DFNA",
     "vin": "1GTW7BFF4H1308338",
     "gps": {
-      "latitude": 49.3093185,
-      "longitude": -124.340096,
-      "dateTime": "2026-12-05T19:03:09.000Z"
+      "latitude": 49.6803703,
+      "longitude": -124.997108,
+      "dateTime": "2026-12-06T01:27:40.000Z"
     }
   },
   {
@@ -64,9 +64,9 @@
     "name": "701 DFNA",
     "vin": "1FTBR1Y80SKB17552",
     "gps": {
-      "latitude": 49.3141899,
-      "longitude": -124.265656,
-      "dateTime": "2026-12-05T19:03:03.550Z"
+      "latitude": 49.3211632,
+      "longitude": -124.30587,
+      "dateTime": "2026-12-06T01:27:11.640Z"
     }
   },
   {
@@ -74,9 +74,9 @@
     "name": "593 DFNA",
     "vin": "1FTBR1C8XLKB56819",
     "gps": {
-      "latitude": 49.0050964,
-      "longitude": -123.833435,
-      "dateTime": "2026-12-05T18:50:23.263Z"
+      "latitude": 49.2284126,
+      "longitude": -124.054283,
+      "dateTime": "2026-12-06T01:27:44.013Z"
     }
   },
   {
@@ -84,9 +84,9 @@
     "name": "47 DFNA",
     "vin": "1FTYR2XM6HKA32559",
     "gps": {
-      "latitude": 49.3003387,
-      "longitude": -124.257065,
-      "dateTime": "2026-12-05T19:03:20.630Z"
+      "latitude": 49.6841927,
+      "longitude": -125.019051,
+      "dateTime": "2026-12-06T01:26:22.573Z"
     }
   },
   {
@@ -94,9 +94,9 @@
     "name": "550 DFNA",
     "vin": "1GCWGBFPXJ1316670",
     "gps": {
-      "latitude": 49.6870079,
-      "longitude": -124.940544,
-      "dateTime": "2026-12-05T19:02:41.000Z"
+      "latitude": 49.2522545,
+      "longitude": -124.120766,
+      "dateTime": "2026-12-06T01:27:48.243Z"
     }
   },
   {
@@ -104,9 +104,9 @@
     "name": "619 DFNA",
     "vin": "1FTBR2X84SKA61042",
     "gps": {
-      "latitude": 49.2685127,
-      "longitude": -124.762062,
-      "dateTime": "2026-12-05T19:02:58.000Z"
+      "latitude": 49.2567062,
+      "longitude": -124.778664,
+      "dateTime": "2026-12-06T01:27:26.000Z"
     }
   },
   {
@@ -114,9 +114,9 @@
     "name": "220 DFNA",
     "vin": "1FTYR2YM9JKB00700",
     "gps": {
-      "latitude": 49.6240959,
-      "longitude": -125.001717,
-      "dateTime": "2026-12-05T19:02:56.000Z"
+      "latitude": 49.5597038,
+      "longitude": -124.895401,
+      "dateTime": "2026-12-06T01:26:52.000Z"
     }
   },
   {
@@ -124,7 +124,7 @@
     "name": "238 DFNA",
     "vin": "1FTBR3X87MKA27427",
     "gps": {
-      "latitude": 49.0111313,
+      "latitude": 49.011131,
       "longitude": -123.839806,
       "dateTime": "2026-12-05T17:18:58.000Z"
     }
@@ -134,9 +134,9 @@
     "name": "545 DFNA",
     "vin": "1GTW7BFF0H1345287",
     "gps": {
-      "latitude": 49.135273,
-      "longitude": -123.943565,
-      "dateTime": "2026-12-05T19:03:23.430Z"
+      "latitude": 49.8183289,
+      "longitude": -125.119858,
+      "dateTime": "2026-12-06T01:26:47.880Z"
     }
   },
   {
@@ -144,9 +144,9 @@
     "name": "600 DFNA",
     "vin": "1FTBR2C80RKB36691",
     "gps": {
-      "latitude": 49.2652779,
-      "longitude": -124.789482,
-      "dateTime": "2026-12-05T19:02:35.420Z"
+      "latitude": 49.2653694,
+      "longitude": -124.789131,
+      "dateTime": "2026-12-06T01:27:45.737Z"
     }
   },
   {
@@ -154,9 +154,9 @@
     "name": "588 DFNA",
     "vin": "1FTBR2CG4RKA37394",
     "gps": {
-      "latitude": 49.3147316,
-      "longitude": -124.322098,
-      "dateTime": "2026-12-05T19:03:24.627Z"
+      "latitude": 49.3038902,
+      "longitude": -124.313499,
+      "dateTime": "2026-12-06T01:27:34.140Z"
     }
   },
   {
@@ -174,9 +174,9 @@
     "name": "229h DFNA",
     "vin": "1FTYR2CM7KKB58426",
     "gps": {
-      "latitude": 49.2723312,
-      "longitude": -124.234955,
-      "dateTime": "2026-12-05T19:03:28.000Z"
+      "latitude": 49.9526215,
+      "longitude": -125.252724,
+      "dateTime": "2026-12-06T01:27:50.000Z"
     }
   },
   {
@@ -184,9 +184,9 @@
     "name": "606 DFNA",
     "vin": "1FTBR2C80RKB36576",
     "gps": {
-      "latitude": 49.3129425,
-      "longitude": -124.494438,
-      "dateTime": "2026-12-05T19:03:21.530Z"
+      "latitude": 49.3058395,
+      "longitude": -124.50943,
+      "dateTime": "2026-12-06T01:27:23.970Z"
     }
   },
   {
@@ -194,9 +194,9 @@
     "name": "206 DFNA",
     "vin": "1FTYR2CMXHKB44660",
     "gps": {
-      "latitude": 49.005722,
-      "longitude": -123.833603,
-      "dateTime": "2026-12-05T19:02:01.000Z"
+      "latitude": 49.6963921,
+      "longitude": -124.965248,
+      "dateTime": "2026-12-06T01:27:52.000Z"
     }
   },
   {
@@ -204,9 +204,9 @@
     "name": "213 DFNA",
     "vin": "1FTBW2XM9HKB44674",
     "gps": {
-      "latitude": 49.212944,
-      "longitude": -124.008766,
-      "dateTime": "2026-12-05T19:03:09.033Z"
+      "latitude": 49.2058601,
+      "longitude": -123.997887,
+      "dateTime": "2026-12-06T01:26:48.827Z"
     }
   },
   {
@@ -214,9 +214,9 @@
     "name": "703 DFNA",
     "vin": "1FTBR1Y85SKB17336",
     "gps": {
-      "latitude": 49.2523842,
-      "longitude": -124.121201,
-      "dateTime": "2026-12-05T19:02:14.750Z"
+      "latitude": 49.2672462,
+      "longitude": -124.811485,
+      "dateTime": "2026-12-06T01:28:00.000Z"
     }
   },
   {
@@ -224,9 +224,9 @@
     "name": "202 DFNA - SPARE",
     "vin": "1FTYR2CM7HKB44664",
     "gps": {
-      "latitude": 49.0395088,
-      "longitude": -123.865601,
-      "dateTime": "2026-12-05T19:03:36.177Z"
+      "latitude": 49.19384,
+      "longitude": -124.00502,
+      "dateTime": "2026-12-06T01:27:30.500Z"
     }
   },
   {
@@ -244,9 +244,9 @@
     "name": "537 DFNA",
     "vin": "1FTYR2CMXHKB23713",
     "gps": {
-      "latitude": 49.0396156,
-      "longitude": -123.865585,
-      "dateTime": "2026-12-05T19:03:40.050Z"
+      "latitude": 49.2355461,
+      "longitude": -124.02491,
+      "dateTime": "2026-12-06T01:28:01.113Z"
     }
   },
   {
@@ -254,9 +254,9 @@
     "name": "624 DFNA",
     "vin": "1FTBR2C85SKB16796",
     "gps": {
-      "latitude": 49.3475227,
-      "longitude": -124.463669,
-      "dateTime": "2026-12-05T19:03:35.370Z"
+      "latitude": 49.305645,
+      "longitude": -124.524971,
+      "dateTime": "2026-12-06T01:26:25.093Z"
     }
   },
   {
@@ -264,9 +264,9 @@
     "name": "257 DFNA",
     "vin": "1FTBW3U81PKB84582",
     "gps": {
-      "latitude": 49.1256676,
-      "longitude": -123.926422,
-      "dateTime": "2026-12-05T19:03:41.000Z"
+      "latitude": 49.0404015,
+      "longitude": -123.866562,
+      "dateTime": "2026-12-06T00:17:56.813Z"
     }
   },
   {
@@ -274,9 +274,9 @@
     "name": "515 DFNA",
     "vin": "1GTW7BFF0H1266766",
     "gps": {
-      "latitude": 49.0394173,
-      "longitude": -123.86586,
-      "dateTime": "2026-12-05T19:03:09.910Z"
+      "latitude": 49.9949379,
+      "longitude": -125.246643,
+      "dateTime": "2026-12-06T01:27:42.940Z"
     }
   },
   {
@@ -284,9 +284,9 @@
     "name": "214 DFNA",
     "vin": "1FTYR2CM4HKB44671",
     "gps": {
-      "latitude": 49.0056496,
-      "longitude": -123.833549,
-      "dateTime": "2026-12-05T19:03:20.000Z"
+      "latitude": 49.7106552,
+      "longitude": -124.945717,
+      "dateTime": "2026-12-06T01:27:30.000Z"
     }
   },
   {
@@ -296,7 +296,7 @@
     "gps": {
       "latitude": 49.0405045,
       "longitude": -123.865433,
-      "dateTime": "2026-12-05T18:33:55.840Z"
+      "dateTime": "2026-12-06T01:06:42.263Z"
     }
   },
   {
@@ -304,9 +304,9 @@
     "name": "589 DFNA",
     "vin": "1FTBR2CG7RKA36935",
     "gps": {
-      "latitude": 49.2224846,
-      "longitude": -124.797432,
-      "dateTime": "2026-12-05T19:03:42.370Z"
+      "latitude": 49.2642059,
+      "longitude": -124.725098,
+      "dateTime": "2026-12-06T01:28:11.320Z"
     }
   },
   {
@@ -324,9 +324,9 @@
     "name": "581 DFNA",
     "vin": "1FTYR2CM9KKB88172",
     "gps": {
-      "latitude": 49.0529175,
-      "longitude": -123.877441,
-      "dateTime": "2026-12-05T19:03:47.000Z"
+      "latitude": 49.4405594,
+      "longitude": -124.684967,
+      "dateTime": "2026-12-06T01:28:06.000Z"
     }
   },
   {
@@ -334,9 +334,9 @@
     "name": "622 DFNA",
     "vin": "1FTBR2C82SKB17016",
     "gps": {
-      "latitude": 49.5217171,
-      "longitude": -124.856537,
-      "dateTime": "2026-12-05T19:03:46.717Z"
+      "latitude": 49.6257172,
+      "longitude": -125.019638,
+      "dateTime": "2026-12-06T01:28:14.590Z"
     }
   },
   {
@@ -344,9 +344,9 @@
     "name": "WRC 6133 DFNA",
     "vin": "1FTNR1YM1FKA70709",
     "gps": {
-      "latitude": 49.305191,
-      "longitude": -124.267494,
-      "dateTime": "2026-12-05T19:03:54.000Z"
+      "latitude": 49.2932358,
+      "longitude": -124.225945,
+      "dateTime": "2026-12-06T01:28:18.000Z"
     }
   },
   {
@@ -354,9 +354,9 @@
     "name": "617 DFNA",
     "vin": "1FTBR2X83SKA61453",
     "gps": {
-      "latitude": 49.0056114,
-      "longitude": -123.833061,
-      "dateTime": "2026-12-05T18:56:25.070Z"
+      "latitude": 49.1890831,
+      "longitude": -123.974312,
+      "dateTime": "2026-12-06T01:28:12.000Z"
     }
   },
   {
@@ -366,7 +366,7 @@
     "gps": {
       "latitude": 49.1075287,
       "longitude": -123.893387,
-      "dateTime": "2026-12-05T18:46:14.543Z"
+      "dateTime": "2026-12-05T23:18:11.297Z"
     }
   },
   {
@@ -374,9 +374,9 @@
     "name": "618 DFNA",
     "vin": "1FTBR2X81SKA61760",
     "gps": {
-      "latitude": 49.0404625,
-      "longitude": -123.866333,
-      "dateTime": "2026-12-05T18:35:35.400Z"
+      "latitude": 49.3140678,
+      "longitude": -124.327385,
+      "dateTime": "2026-12-06T01:28:01.000Z"
     }
   },
   {
@@ -386,7 +386,7 @@
     "gps": {
       "latitude": 49.1073875,
       "longitude": -123.892815,
-      "dateTime": "2026-12-05T18:50:58.203Z"
+      "dateTime": "2026-12-06T01:04:57.357Z"
     }
   },
   {
@@ -394,9 +394,9 @@
     "name": "583 DFNA",
     "vin": "1FTYE1YM1KKA90302",
     "gps": {
-      "latitude": 49.9594574,
-      "longitude": -125.209846,
-      "dateTime": "2026-12-05T19:03:50.967Z"
+      "latitude": 50.0232124,
+      "longitude": -125.24781,
+      "dateTime": "2026-12-06T01:27:56.000Z"
     }
   },
   {
@@ -404,9 +404,9 @@
     "name": "75 DFNA @ Arras auto repair",
     "vin": "1GCWGBFP2J1237591",
     "gps": {
-      "latitude": 49.0405006,
-      "longitude": -123.86528,
-      "dateTime": "2026-12-05T18:41:28.530Z"
+      "latitude": 49.0405426,
+      "longitude": -123.865295,
+      "dateTime": "2026-12-06T01:08:44.077Z"
     }
   },
   {
@@ -414,9 +414,9 @@
     "name": "610 DFNA",
     "vin": "1FTBR2Y80PKA44972",
     "gps": {
-      "latitude": 49.4659958,
-      "longitude": -124.772171,
-      "dateTime": "2026-12-05T19:02:34.140Z"
+      "latitude": 49.1348724,
+      "longitude": -123.936836,
+      "dateTime": "2026-12-06T01:28:26.640Z"
     }
   },
   {
@@ -424,9 +424,9 @@
     "name": "215 DFNA",
     "vin": "1FTYR2CM6HKB44669",
     "gps": {
-      "latitude": 49.3265495,
-      "longitude": -124.326584,
-      "dateTime": "2026-12-05T19:03:53.870Z"
+      "latitude": 49.3319435,
+      "longitude": -124.363167,
+      "dateTime": "2026-12-06T01:28:28.673Z"
     }
   },
   {
@@ -434,9 +434,9 @@
     "name": "579 DFNA",
     "vin": "1FTYE2CM4HKA93149",
     "gps": {
-      "latitude": 49.3451729,
-      "longitude": -124.440247,
-      "dateTime": "2026-12-05T19:03:43.780Z"
+      "latitude": 49.3443794,
+      "longitude": -124.375862,
+      "dateTime": "2026-12-06T01:27:38.110Z"
     }
   },
   {
@@ -444,9 +444,9 @@
     "name": "566 DFNA",
     "vin": "1FTYE1ZM4JKA12304",
     "gps": {
-      "latitude": 49.7084885,
-      "longitude": -125.020866,
-      "dateTime": "2026-12-05T19:04:05.210Z"
+      "latitude": 49.5358543,
+      "longitude": -124.872002,
+      "dateTime": "2026-12-06T01:28:24.300Z"
     }
   },
   {
@@ -454,9 +454,9 @@
     "name": "544 DFNA",
     "vin": "1GTW7BFFXH1327816",
     "gps": {
-      "latitude": 49.6918144,
-      "longitude": -124.968491,
-      "dateTime": "2026-12-05T19:04:06.560Z"
+      "latitude": 49.4697266,
+      "longitude": -124.803352,
+      "dateTime": "2026-12-06T01:28:27.353Z"
     }
   },
   {
@@ -474,9 +474,9 @@
     "name": "608 DFNA",
     "vin": "1FTBR2C84RKB36595",
     "gps": {
-      "latitude": 49.2375526,
-      "longitude": -124.040619,
-      "dateTime": "2026-12-05T18:40:16.747Z"
+      "latitude": 49.2372475,
+      "longitude": -124.031219,
+      "dateTime": "2026-12-06T01:28:12.877Z"
     }
   },
   {
@@ -494,9 +494,9 @@
     "name": "55 DFNA",
     "vin": "1GCWGBFP3J1236305",
     "gps": {
-      "latitude": 49.8830986,
-      "longitude": -125.216209,
-      "dateTime": "2026-12-05T19:04:11.667Z"
+      "latitude": 49.6529465,
+      "longitude": -125.031044,
+      "dateTime": "2026-12-06T01:28:25.070Z"
     }
   },
   {
@@ -506,7 +506,7 @@
     "gps": {
       "latitude": 48.9556046,
       "longitude": -123.780083,
-      "dateTime": "2026-12-05T18:38:50.563Z"
+      "dateTime": "2026-12-06T01:08:50.080Z"
     }
   },
   {
@@ -514,9 +514,9 @@
     "name": "203 DFNA",
     "vin": "1FTYR2CM5HKB44663",
     "gps": {
-      "latitude": 49.0050774,
-      "longitude": -123.83326,
-      "dateTime": "2026-12-05T18:49:59.730Z"
+      "latitude": 49.8651009,
+      "longitude": -125.142273,
+      "dateTime": "2026-12-06T01:28:02.483Z"
     }
   },
   {
@@ -526,7 +526,7 @@
     "gps": {
       "latitude": 49.0402374,
       "longitude": -123.866241,
-      "dateTime": "2026-12-05T18:46:20.193Z"
+      "dateTime": "2026-12-06T01:19:08.207Z"
     }
   },
   {
@@ -534,9 +534,9 @@
     "name": "564 DFNA",
     "vin": "1FTYE1ZM4JKA22198",
     "gps": {
-      "latitude": 49.6136513,
-      "longitude": -124.990646,
-      "dateTime": "2026-12-05T19:04:19.000Z"
+      "latitude": 49.9970245,
+      "longitude": -125.232445,
+      "dateTime": "2026-12-06T01:28:01.000Z"
     }
   },
   {
@@ -544,9 +544,9 @@
     "name": "231 DFNA",
     "vin": "1FTYR2CM5KKB58425",
     "gps": {
-      "latitude": 49.2522736,
-      "longitude": -124.121117,
-      "dateTime": "2026-12-05T19:03:38.953Z"
+      "latitude": 50.0128479,
+      "longitude": -125.239334,
+      "dateTime": "2026-12-06T01:28:39.000Z"
     }
   },
   {
@@ -554,9 +554,9 @@
     "name": "587 DFNA",
     "vin": "1FTBR2CG3RKA36947",
     "gps": {
-      "latitude": 49.2324715,
-      "longitude": -124.810371,
-      "dateTime": "2026-12-05T18:53:41.737Z"
+      "latitude": 49.2716789,
+      "longitude": -124.675392,
+      "dateTime": "2026-12-06T01:28:40.293Z"
     }
   },
   {
@@ -564,9 +564,9 @@
     "name": "234 DFNA",
     "vin": "1FTBR1C82LKA37887",
     "gps": {
-      "latitude": 49.0057755,
-      "longitude": -123.833611,
-      "dateTime": "2026-12-05T19:04:20.000Z"
+      "latitude": 49.2173843,
+      "longitude": -124.001381,
+      "dateTime": "2026-12-06T01:28:40.000Z"
     }
   },
   {
@@ -574,9 +574,9 @@
     "name": "700 DFNA",
     "vin": "1FTBR1C80SKA61832",
     "gps": {
-      "latitude": 49.2465401,
-      "longitude": -124.688606,
-      "dateTime": "2026-12-05T19:04:17.423Z"
+      "latitude": 49.2559929,
+      "longitude": -124.777458,
+      "dateTime": "2026-12-06T01:28:43.440Z"
     }
   },
   {
@@ -584,9 +584,9 @@
     "name": "224 DFNA",
     "vin": "1FTYR2CM5KKA44859",
     "gps": {
-      "latitude": 49.0056076,
-      "longitude": -123.833496,
-      "dateTime": "2026-12-05T19:02:42.860Z"
+      "latitude": 49.3525696,
+      "longitude": -124.469711,
+      "dateTime": "2026-12-06T01:28:27.000Z"
     }
   },
   {
@@ -596,7 +596,7 @@
     "gps": {
       "latitude": 49.04039,
       "longitude": -123.866302,
-      "dateTime": "2026-12-05T18:55:54.057Z"
+      "dateTime": "2026-12-06T01:28:41.100Z"
     }
   },
   {
@@ -604,9 +604,9 @@
     "name": "252 DFNA",
     "vin": "1FTBW3U8XPKB34635",
     "gps": {
-      "latitude": 49.2060928,
-      "longitude": -123.970596,
-      "dateTime": "2026-12-05T19:04:23.000Z"
+      "latitude": 49.2115593,
+      "longitude": -123.974846,
+      "dateTime": "2026-12-06T01:28:45.673Z"
     }
   },
   {
@@ -614,9 +614,9 @@
     "name": "533 DFNA",
     "vin": "1GTW7BFF5H1338156",
     "gps": {
-      "latitude": 49.6818771,
-      "longitude": -124.944946,
-      "dateTime": "2026-12-05T19:03:36.430Z"
+      "latitude": 49.0356789,
+      "longitude": -123.86097,
+      "dateTime": "2026-12-06T01:28:46.470Z"
     }
   },
   {
@@ -624,9 +624,9 @@
     "name": "561 DFNA",
     "vin": "1GCWGBFP6K1196948",
     "gps": {
-      "latitude": 49.0085945,
-      "longitude": -123.835083,
-      "dateTime": "2026-12-05T19:04:25.000Z"
+      "latitude": 49.6980667,
+      "longitude": -124.985176,
+      "dateTime": "2026-12-06T01:27:42.257Z"
     }
   },
   {
@@ -634,9 +634,9 @@
     "name": "239 DFNA",
     "vin": "1FTBR3X81MKA00658",
     "gps": {
-      "latitude": 49.0049934,
-      "longitude": -123.833,
-      "dateTime": "2026-12-05T19:04:20.913Z"
+      "latitude": 49.3534279,
+      "longitude": -124.424835,
+      "dateTime": "2026-12-06T01:28:44.093Z"
     }
   },
   {
@@ -656,7 +656,7 @@
     "gps": {
       "latitude": 49.0402069,
       "longitude": -123.866432,
-      "dateTime": "2026-12-05T19:01:58.423Z"
+      "dateTime": "2026-12-06T01:04:33.067Z"
     }
   },
   {
@@ -664,9 +664,9 @@
     "name": "603 DFNA",
     "vin": "1FTBR2C86RKB36694",
     "gps": {
-      "latitude": 49.2515564,
-      "longitude": -124.148956,
-      "dateTime": "2026-12-05T19:04:37.070Z"
+      "latitude": 49.324791,
+      "longitude": -124.570724,
+      "dateTime": "2026-12-06T01:28:45.120Z"
     }
   },
   {
@@ -684,9 +684,9 @@
     "name": "65 DFNA",
     "vin": "1GCWGBFF6H1332995",
     "gps": {
-      "latitude": 49.0397682,
-      "longitude": -123.865578,
-      "dateTime": "2026-12-05T18:53:44.737Z"
+      "latitude": 49.288517,
+      "longitude": -124.193947,
+      "dateTime": "2026-12-06T01:12:31.047Z"
     }
   },
   {
@@ -694,9 +694,9 @@
     "name": "592 DFNA",
     "vin": "1FTBR1C88LKB56818",
     "gps": {
-      "latitude": 49.1355896,
-      "longitude": -123.939804,
-      "dateTime": "2026-12-05T19:04:38.990Z"
+      "latitude": 49.9796677,
+      "longitude": -125.241638,
+      "dateTime": "2026-12-06T01:27:31.900Z"
     }
   },
   {
@@ -704,9 +704,9 @@
     "name": "613 DFNA",
     "vin": "1FTBR2Y87PKA61235",
     "gps": {
-      "latitude": 49.678936,
-      "longitude": -124.884888,
-      "dateTime": "2026-12-05T19:03:25.480Z"
+      "latitude": 49.6966476,
+      "longitude": -124.958206,
+      "dateTime": "2026-12-06T01:28:50.930Z"
     }
   },
   {
@@ -724,9 +724,9 @@
     "name": "585 DFNA",
     "vin": "1FTBR1C84PKB58068",
     "gps": {
-      "latitude": 49.3314133,
-      "longitude": -124.337845,
-      "dateTime": "2026-12-05T19:04:30.013Z"
+      "latitude": 49.1888046,
+      "longitude": -124.003906,
+      "dateTime": "2026-12-06T01:28:55.563Z"
     }
   },
   {
@@ -734,9 +734,9 @@
     "name": "586 DFNA",
     "vin": "1FTBR2CG9RKA36905",
     "gps": {
-      "latitude": 49.2326927,
-      "longitude": -124.079323,
-      "dateTime": "2026-12-05T19:04:34.000Z"
+      "latitude": 49.2313766,
+      "longitude": -124.027023,
+      "dateTime": "2026-12-06T01:28:38.000Z"
     }
   },
   {
@@ -744,9 +744,9 @@
     "name": "609 DFNA",
     "vin": "1FTBR2C83RKB36619",
     "gps": {
-      "latitude": 49.2133102,
-      "longitude": -124.043442,
-      "dateTime": "2026-12-05T19:04:44.183Z"
+      "latitude": 49.3906975,
+      "longitude": -124.608604,
+      "dateTime": "2026-12-06T01:29:00.487Z"
     }
   },
   {
@@ -754,9 +754,9 @@
     "name": "594 DFNA",
     "vin": "1FTBR1CG7PKA58604",
     "gps": {
-      "latitude": 49.243885,
-      "longitude": -124.790558,
-      "dateTime": "2026-12-05T19:03:27.020Z"
+      "latitude": 49.2445641,
+      "longitude": -124.799286,
+      "dateTime": "2026-12-06T01:28:39.727Z"
     }
   },
   {
@@ -764,9 +764,9 @@
     "name": "577 DFNA",
     "vin": "1GTW7AFGXJ1325525",
     "gps": {
-      "latitude": 49.0055313,
-      "longitude": -123.833458,
-      "dateTime": "2026-12-05T19:03:49.020Z"
+      "latitude": 50.0094376,
+      "longitude": -125.279823,
+      "dateTime": "2026-12-06T01:29:02.000Z"
     }
   },
   {
@@ -774,9 +774,9 @@
     "name": "601 DFNA",
     "vin": "1FTBR2C80RKB36643",
     "gps": {
-      "latitude": 49.2008247,
-      "longitude": -124.028275,
-      "dateTime": "2026-12-05T19:04:51.280Z"
+      "latitude": 49.2699585,
+      "longitude": -124.333069,
+      "dateTime": "2026-12-06T01:29:02.127Z"
     }
   },
   {
@@ -784,9 +784,9 @@
     "name": "620 DFNA",
     "vin": "1FTBR2C86SKB16953",
     "gps": {
-      "latitude": 49.0051079,
-      "longitude": -123.832985,
-      "dateTime": "2026-12-05T18:51:18.217Z"
+      "latitude": 49.1948395,
+      "longitude": -123.970741,
+      "dateTime": "2026-12-06T01:28:18.960Z"
     }
   },
   {
@@ -794,9 +794,9 @@
     "name": "525 DFNA",
     "vin": "1GCWGBFP5J1280872",
     "gps": {
-      "latitude": 49.7170601,
-      "longitude": -124.933746,
-      "dateTime": "2026-12-05T19:03:53.000Z"
+      "latitude": 49.3105278,
+      "longitude": -124.342987,
+      "dateTime": "2026-12-06T01:29:00.000Z"
     }
   },
   {
@@ -804,9 +804,9 @@
     "name": "595 DFNA",
     "vin": "1FTYR2XM3KKA72606",
     "gps": {
-      "latitude": 49.2401276,
-      "longitude": -124.057884,
-      "dateTime": "2026-12-05T19:04:19.107Z"
+      "latitude": 49.2534447,
+      "longitude": -124.103912,
+      "dateTime": "2026-12-06T01:29:00.040Z"
     }
   },
   {
@@ -814,9 +814,9 @@
     "name": "598 DFNA",
     "vin": "1FTYR2CM4KKB88211",
     "gps": {
-      "latitude": 49.0055046,
-      "longitude": -123.833374,
-      "dateTime": "2026-12-05T19:04:44.353Z"
+      "latitude": 49.1787148,
+      "longitude": -123.948326,
+      "dateTime": "2026-12-06T01:28:43.413Z"
     }
   },
   {
@@ -824,9 +824,9 @@
     "name": "615 DFNA",
     "vin": "1FTBR2Y87PKB23748",
     "gps": {
-      "latitude": 49.3035011,
-      "longitude": -124.458725,
-      "dateTime": "2026-12-05T19:04:54.023Z"
+      "latitude": 49.2862473,
+      "longitude": -124.975067,
+      "dateTime": "2026-12-06T01:29:08.270Z"
     }
   },
   {
@@ -836,7 +836,7 @@
     "gps": {
       "latitude": 49.0402031,
       "longitude": -123.866814,
-      "dateTime": "2026-12-05T18:45:35.347Z"
+      "dateTime": "2026-12-06T01:18:23.467Z"
     }
   },
   {
@@ -844,9 +844,9 @@
     "name": "607 DFNA",
     "vin": "1FTBR2C88RKB36373",
     "gps": {
-      "latitude": 49.144722,
-      "longitude": -123.97023,
-      "dateTime": "2026-12-05T19:04:59.870Z"
+      "latitude": 49.2846336,
+      "longitude": -124.850677,
+      "dateTime": "2026-12-06T01:13:29.080Z"
     }
   },
   {
@@ -856,7 +856,7 @@
     "gps": {
       "latitude": 49.0403824,
       "longitude": -123.866409,
-      "dateTime": "2026-12-05T18:40:00.293Z"
+      "dateTime": "2026-12-06T01:12:48.447Z"
     }
   },
   {
@@ -864,9 +864,9 @@
     "name": "623 DFNA",
     "vin": "1FTBR2C88SKB16677",
     "gps": {
-      "latitude": 49.2736931,
-      "longitude": -124.176559,
-      "dateTime": "2026-12-05T19:05:02.000Z"
+      "latitude": 49.0483742,
+      "longitude": -123.876656,
+      "dateTime": "2026-12-06T01:29:13.000Z"
     }
   },
   {
@@ -874,9 +874,9 @@
     "name": "621 DFNA",
     "vin": "1FTBR2X86SKA61141",
     "gps": {
-      "latitude": 49.0398102,
-      "longitude": -123.86554,
-      "dateTime": "2026-12-05T18:51:44.743Z"
+      "latitude": 49.2657356,
+      "longitude": -124.837341,
+      "dateTime": "2026-12-06T01:26:56.727Z"
     }
   },
   {
@@ -884,9 +884,9 @@
     "name": "225 DFNA",
     "vin": "1FTBW2XM2KKA44861",
     "gps": {
-      "latitude": 49.1798096,
-      "longitude": -123.977341,
-      "dateTime": "2026-12-05T19:02:49.160Z"
+      "latitude": 49.208622,
+      "longitude": -124.026909,
+      "dateTime": "2026-12-06T01:28:25.000Z"
     }
   },
   {
@@ -894,9 +894,9 @@
     "name": "614 DFNA",
     "vin": "1FTBR2Y87PKA61249",
     "gps": {
-      "latitude": 49.6860962,
-      "longitude": -125.012146,
-      "dateTime": "2026-12-05T19:04:57.360Z"
+      "latitude": 49.6908531,
+      "longitude": -124.996811,
+      "dateTime": "2026-12-06T01:29:19.300Z"
     }
   },
   {
@@ -914,9 +914,9 @@
     "name": "702 DFNA",
     "vin": "1FTBR1C8XSKA79299",
     "gps": {
-      "latitude": 49.2722015,
-      "longitude": -124.789284,
-      "dateTime": "2026-12-05T19:04:13.000Z"
+      "latitude": 49.3257675,
+      "longitude": -124.422966,
+      "dateTime": "2026-12-06T01:29:22.000Z"
     }
   },
   {
@@ -924,9 +924,9 @@
     "name": "612 DFNA",
     "vin": "1FTBR2Y87PKA44709",
     "gps": {
-      "latitude": 49.7735481,
-      "longitude": -125.032578,
-      "dateTime": "2026-12-05T19:04:58.860Z"
+      "latitude": 49.3695869,
+      "longitude": -124.613594,
+      "dateTime": "2026-12-06T01:29:06.503Z"
     }
   },
   {
@@ -934,9 +934,9 @@
     "name": "580 DFNA",
     "vin": "1FTYR2CM5KKB88170",
     "gps": {
-      "latitude": 49.0053329,
-      "longitude": -123.833046,
-      "dateTime": "2026-12-05T18:52:29.143Z"
+      "latitude": 49.2015724,
+      "longitude": -124.040131,
+      "dateTime": "2026-12-06T01:01:33.163Z"
     }
   },
   {
@@ -944,9 +944,9 @@
     "name": "DFNA 232 - Victoria (Craig)",
     "vin": "1FTYR2CM9KKB58427",
     "gps": {
-      "latitude": 49.0050545,
-      "longitude": -123.833229,
-      "dateTime": "2026-12-05T19:05:03.903Z"
+      "latitude": 49.6204376,
+      "longitude": -125.022987,
+      "dateTime": "2026-12-06T01:28:16.000Z"
     }
   },
   {
@@ -954,9 +954,9 @@
     "name": "616 DFNA",
     "vin": "1FTBR2Y84PKA44702",
     "gps": {
-      "latitude": 50.0246811,
-      "longitude": -125.246674,
-      "dateTime": "2026-12-05T19:05:14.017Z"
+      "latitude": 49.8408394,
+      "longitude": -125.210602,
+      "dateTime": "2026-12-06T01:29:21.070Z"
     }
   },
   {
@@ -964,9 +964,9 @@
     "name": "518 DFNA",
     "vin": "1GTW7BFF2H1207590",
     "gps": {
-      "latitude": 49.3180161,
-      "longitude": -124.388145,
-      "dateTime": "2026-12-05T19:05:17.000Z"
+      "latitude": 50.0086288,
+      "longitude": -125.238106,
+      "dateTime": "2026-12-06T01:28:30.947Z"
     }
   },
   {
@@ -984,9 +984,9 @@
     "name": "591 DFNA",
     "vin": "1FTBR1C80MKA08860",
     "gps": {
-      "latitude": 49.1642113,
-      "longitude": -123.935768,
-      "dateTime": "2026-12-05T19:05:20.870Z"
+      "latitude": 49.2121544,
+      "longitude": -123.945206,
+      "dateTime": "2026-12-06T01:28:26.983Z"
     }
   },
   {
@@ -994,9 +994,9 @@
     "name": "563 DFNA",
     "vin": "1GTW7BFF9H1266703",
     "gps": {
-      "latitude": 49.0402679,
-      "longitude": -123.866982,
-      "dateTime": "2026-12-05T19:00:04.230Z"
+      "latitude": 49.0401649,
+      "longitude": -123.866814,
+      "dateTime": "2026-12-06T01:13:50.590Z"
     }
   },
   {
@@ -1004,9 +1004,9 @@
     "name": "602 DFNA",
     "vin": "1FTBR2C82RKB36398",
     "gps": {
-      "latitude": 49.0394096,
-      "longitude": -123.865768,
-      "dateTime": "2026-12-05T19:05:11.243Z"
+      "latitude": 49.2041588,
+      "longitude": -124.018524,
+      "dateTime": "2026-12-06T01:29:19.150Z"
     }
   },
   {
@@ -1014,9 +1014,9 @@
     "name": "604 DFNA",
     "vin": "1FTBR2C8XRKB37069",
     "gps": {
-      "latitude": 49.2093048,
-      "longitude": -123.975197,
-      "dateTime": "2026-12-05T19:04:33.210Z"
+      "latitude": 49.1987305,
+      "longitude": -123.971291,
+      "dateTime": "2026-12-06T01:29:36.730Z"
     }
   },
   {
@@ -1024,9 +1024,9 @@
     "name": "219 DFNA",
     "vin": "1FTYR2CM2HKB44667",
     "gps": {
-      "latitude": 49.039875,
-      "longitude": -123.865562,
-      "dateTime": "2026-12-05T19:04:49.000Z"
+      "latitude": 49.1810608,
+      "longitude": -123.963562,
+      "dateTime": "2026-12-06T01:29:39.000Z"
     }
   },
   {
@@ -1034,9 +1034,9 @@
     "name": "223 - DFNA",
     "vin": "1FTYR2CM3JKB00697",
     "gps": {
-      "latitude": 49.2054825,
-      "longitude": -124.033028,
-      "dateTime": "2026-12-05T19:05:28.000Z"
+      "latitude": 49.6276207,
+      "longitude": -124.915024,
+      "dateTime": "2026-12-06T01:29:36.000Z"
     }
   }
 ]
